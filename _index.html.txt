@@ -1,0 +1,199 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Les Baux de Paris</title>
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+}
+
+
+header{
+background:#8b0000;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+
+section{
+padding:40px;
+max-width:900px;
+margin:auto;
+background:white;
+margin-top:20px;
+border-radius:8px;
+}
+
+
+h2{
+color:#8b0000;
+}
+
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+border-bottom:1px solid #ddd;
+padding:8px 0;
+}
+
+
+form{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+
+input, textarea{
+padding:10px;
+font-size:16px;
+}
+
+
+button{
+padding:12px;
+background:#8b0000;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+
+footer{
+background:#333;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:20px;
+}
+</style>
+</head>
+
+
+<body>
+
+
+<header>
+<h1>Les Baux de Paris</h1>
+<p>Bistrot français – Rue Mouffetard</p>
+</header>
+
+
+<nav>
+<a href="#menu">Carte</a>
+<a href="#reservation">Réservation</a>
+<a href="#contact">Contact</a>
+</nav>
+
+
+<section id="menu">
+<h2>Notre Carte</h2>
+
+
+<div class="menu-item">
+<span>Steak frites</span>
+<span>18€</span>
+</div>
+
+
+<div class="menu-item">
+<span>Confit de canard</span>
+<span>19€</span>
+</div>
+
+
+<div class="menu-item">
+<span>Bœuf bourguignon</span>
+<span>17€</span>
+</div>
+
+
+<div class="menu-item">
+<span>Salade chèvre chaud</span>
+<span>14€</span>
+</div>
+
+
+<div class="menu-item">
+<span>Tarte Tatin maison</span>
+<span>7€</span>
+</div>
+
+
+<div class="menu-item">
+<span>Verre de vin</span>
+<span>5€</span>
+</div>
+
+
+</section>
+
+
+<section id="reservation">
+<h2>Réserver une table</h2>
+
+
+<form>
+<input type="text" placeholder="Nom" required>
+<input type="email" placeholder="Email" required>
+<input type="date" required>
+<input type="time" required>
+<input type="number" placeholder="Nombre de personnes" required>
+
+
+<button type="submit">Réserver</button>
+</form>
+
+
+</section>
+
+
+<section id="contact">
+<h2>Contact</h2>
+
+
+<p><strong>Adresse :</strong> 71 Rue Mouffetard, 75005 Paris</p>
+<p><strong>Téléphone :</strong> 01 23 45 67 89</p>
+<p><strong>Email :</strong> contact@lesbauxdeparis.fr</p>
+
+
+<iframe
+width="100%"
+height="300"
+style="border:0"
+loading="lazy"
+allowfullscreen
+src="https://www.google.com/maps?q=71+Rue+Mouffetard+Paris&output=embed">
+</iframe>
+
+
+</section>
+
+
+<footer>
+<p>© 2026 Les Baux de Paris – Tous droits réservés</p>
+</footer>
+
+
+</body>
+</html>
